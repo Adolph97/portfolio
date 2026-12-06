@@ -31,7 +31,7 @@ const projects: Project[] = [
     category: 'Business software',
     image: '/Logos/clock-it.png',
     status: 'live',
-    url: 'https://clock-it.org',
+    url: 'https://clock-it-theta.vercel.app',
   },
   {
     title: '10xdev',
