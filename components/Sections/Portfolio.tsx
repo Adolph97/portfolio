@@ -53,15 +53,6 @@ const projects: Project[] = [
     url: 'https://bit.ly/lovequiz26',
   },
   {
-    title: 'Top Minds',
-    summary: 'Interview preparation',
-    desc: 'Practice interviews for tech roles with instant feedback and coaching tailored to each candidate.',
-    category: 'Education',
-    image: '/Logos/robot.png',
-    status: 'soon',
-    url: 'https://topmind.vercel.app',
-  },
-  {
     title: 'Nexoaura',
     summary: 'WhatsApp support assistant',
     desc: 'Answers customer questions on WhatsApp around the clock and hands off to a person when it should.',
@@ -69,14 +60,7 @@ const projects: Project[] = [
     image: '/Logos/Nexoaura.png',
     status: 'soon',
   },
-  {
-    title: 'Signal Pro',
-    summary: 'Trading signal bot',
-    desc: 'Generates market signals for retail traders and delivers them straight to their phones.',
-    category: 'Fintech automation',
-    image: '/Logos/signalpro.jpeg',
-    status: 'soon',
-  },
+
 ];
 
 const ease = [0.16, 1, 0.3, 1] as const;
